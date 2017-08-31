@@ -2,4 +2,4 @@
 
 ## Hello world!
 
-[Presentation](#Presentation)
+[Presentation](https://github.com/diegodossantos95/pokedex/wiki/Presentation)
