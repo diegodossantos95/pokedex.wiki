@@ -2,4 +2,4 @@
 
 ## Hello world!
 
-[Presentation](#presentation)
+[Presentation](/Presentation)
